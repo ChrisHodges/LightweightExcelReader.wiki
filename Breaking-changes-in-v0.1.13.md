@@ -1,0 +1,1 @@
+* Namespace is changed from `LightWeightExcelReader` to `LightweightExcelReader`
