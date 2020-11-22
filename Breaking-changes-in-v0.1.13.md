@@ -1,1 +1,2 @@
 * Namespace is changed from `LightWeightExcelReader` to `LightweightExcelReader`
+* `LightweightExcelReaderSheetNotFoundException` has been removed. Unfound sheets now fire an `ArgumentOutOfRangeException`.
